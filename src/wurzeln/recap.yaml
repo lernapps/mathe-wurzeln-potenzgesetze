@@ -37,7 +37,7 @@ blocks:
         term: Quadratzahl
         explanation:
           Eine Quadratzahl ist das Quadrat einer natürlichen Zahl, zum Beispiel $7^2 = 49$. Die ersten Quadratzahlen
-          sind 1, 4, 9, 16, 25, 36, 49, 64, 81 und 100. Später brauchst du auch 121, 144, 169, 196, 225, 256 und 400.
+          sind 1, 4, 9, 16, 25, 36, 49, 64, 81 und 100.
       - type: definition
         term: Zehnerpotenz
         explanation:
